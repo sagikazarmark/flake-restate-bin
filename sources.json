@@ -1,17 +1,17 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.2",
   "hashes": {
-    "restate-cli-aarch64-apple-darwin.tar.xz": "64b1df688e6de0fe60fb4d165c042bde584b9f0708942b3380dc7011054dcc81",
-    "restate-cli-aarch64-unknown-linux-musl.tar.xz": "52eb0d7d836465634921bb019f81886e8fc65159eed6c9ca51c66797614bb8a9",
-    "restate-cli-x86_64-apple-darwin.tar.xz": "10c7142162c9bd436bd4ab851c7091d98149f03f1d3bc78b0d14ac5875cf1d5a",
-    "restate-cli-x86_64-unknown-linux-musl.tar.xz": "4e53f6e2dd08d12498d002ed9b1019ac93a0e9a46628059d4bd328c18c9a004d",
-    "restate-server-aarch64-apple-darwin.tar.xz": "5bef1dd6fced0bf4309f1d4b8cd40042cc1c0b2dbea5009805e1a0504483769d",
-    "restate-server-aarch64-unknown-linux-musl.tar.xz": "518d037193ffae891833c91d5eb24531639774cf61a285482e981807215361e9",
-    "restate-server-x86_64-apple-darwin.tar.xz": "e06cca0ed375e534bc64d68922a3f76874d72285edda4e0ae5a6e9875c2134f9",
-    "restate-server-x86_64-unknown-linux-musl.tar.xz": "d0ba8870eefd5e9d4b54d4a2a4b739b62cfe7bb86b1a444d497fa1989ac9bb36",
-    "restatectl-aarch64-apple-darwin.tar.xz": "9155a97898fb6bb2ca641dd6cc2a7ec726ff5b7db31efe8c30284947e7158064",
-    "restatectl-aarch64-unknown-linux-musl.tar.xz": "1df9626235fc1a315cf518f09f89319555ca2b318e5b8bc725508aaffb88fac8",
-    "restatectl-x86_64-apple-darwin.tar.xz": "0e3fcef78736729efd3af9332e925279f41464969d6c07c678e1a8896998cdae",
-    "restatectl-x86_64-unknown-linux-musl.tar.xz": "ba7a86b2369fedaaa84ec175bfe3a4af5ecec5ca843b8fe76ec10cebaa457769"
+    "restate-cli-aarch64-apple-darwin.tar.xz": "d027a7aa93e7b720c47d3abcabad8bfe6258c92e6f433c34552afeb07897971c",
+    "restate-cli-aarch64-unknown-linux-musl.tar.xz": "ff5734ae942db026f29859b9f2a15c98095fa533f26ff38e2c5529f4845f249d",
+    "restate-cli-x86_64-apple-darwin.tar.xz": "401266bd335807034d0afea82400631abc26f4ba6bb9c5964cfb028f2e37e530",
+    "restate-cli-x86_64-unknown-linux-musl.tar.xz": "a4de943b7ef502c2444031cadc40afce6fadcbb6137c398e66a514688abf8938",
+    "restate-server-aarch64-apple-darwin.tar.xz": "9ba5bad080de79ed80b7b08bde1d639be914ed6886e8fac07ec4d676fe4f410b",
+    "restate-server-aarch64-unknown-linux-musl.tar.xz": "ceb4279ebe74ecc8a6d6f7a923c5d0f0cbc1d4eec61c96842b6a58715dc26019",
+    "restate-server-x86_64-apple-darwin.tar.xz": "d5c8edf4520bc79e09a5ae8473001604e1be1edd243a06bd1d2e88c59f049bce",
+    "restate-server-x86_64-unknown-linux-musl.tar.xz": "17faa54fd4f5af2dd7148af20aed12e6f45d4bd5ce5594c59c0aa58feb640b3a",
+    "restatectl-aarch64-apple-darwin.tar.xz": "7b505a9f7bc225286c0f50c0bc690f9ac6e766000db83131852443d0ba4f2819",
+    "restatectl-aarch64-unknown-linux-musl.tar.xz": "bac07fa50cd2debbd1d2f0d801decb701d3bf2eafdea91193210df0f06c40453",
+    "restatectl-x86_64-apple-darwin.tar.xz": "7c32cfb94df101375751dfac123362cded70c577c7a8046c7ff0b983882cf815",
+    "restatectl-x86_64-unknown-linux-musl.tar.xz": "921a1dc6d06cf24ddc9caf6ded03bd6c77dca0cc6064add386bc13069c4ef38d"
   }
 }
